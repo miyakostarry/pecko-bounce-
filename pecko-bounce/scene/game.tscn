@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bcge8bvrt2y0c"]
+
+[ext_resource type="PackedScene" uid="uid://sd0ecneord2f" path="res://scene/pecko.tscn" id="1_5kiuu"]
+
+[node name="game" type="Node2D" unique_id=995836422]
+
+[node name="pecko" parent="." unique_id=1957636497 instance=ExtResource("1_5kiuu")]
+position = Vector2(123, 113)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=151812076]
+position = Vector2(224, 19)
+zoom = Vector2(1.5, 1.5)

@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://sd0ecneord2f"]
+
+[ext_resource type="Script" uid="uid://dbytd36m2fjbn" path="res://script/pecko.gd" id="1_klcby"]
+[ext_resource type="Texture2D" uid="uid://4eymdsn7dp05" path="res://assets/Sprite-bubble21.png" id="2_mxigb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qug0s"]
+atlas = ExtResource("2_mxigb")
+region = Rect2(74, 0, 74, 74)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gd05a"]
+atlas = ExtResource("2_mxigb")
+region = Rect2(148, 0, 74, 74)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_86iwx"]
+atlas = ExtResource("2_mxigb")
+region = Rect2(222, 0, 74, 74)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_318mt"]
+atlas = ExtResource("2_mxigb")
+region = Rect2(296, 0, 74, 74)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b8c3x"]
+atlas = ExtResource("2_mxigb")
+region = Rect2(222, 0, 74, 74)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ogaei"]
+atlas = ExtResource("2_mxigb")
+region = Rect2(148, 0, 74, 74)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mjxbh"]
+atlas = ExtResource("2_mxigb")
+region = Rect2(74, 0, 74, 74)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pykq2"]
+atlas = ExtResource("2_mxigb")
+region = Rect2(0, 0, 74, 74)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_186t8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qug0s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gd05a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_86iwx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_318mt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b8c3x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ogaei")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mjxbh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pykq2")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7y57j"]
+radius = 14.0
+height = 38.0
+
+[node name="pecko" type="CharacterBody2D" unique_id=1957636497]
+script = ExtResource("1_klcby")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=779046806]
+sprite_frames = SubResource("SpriteFrames_186t8")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1468805795]
+position = Vector2(0, 10)
+shape = SubResource("CapsuleShape2D_7y57j")
